@@ -1,0 +1,3012 @@
+{
+    "CatalogVersion": "2026.11.10",
+    "TotalKEVs": 1779,
+    "TopVendors": [
+        {
+            "Rank": 1,
+            "Vendor": "Microsoft",
+            "TotalKEVs": 391,
+            "RansomwareKnown": 117,
+            "NumProducts": 72
+        },
+        {
+            "Rank": 2,
+            "Vendor": "Cisco",
+            "TotalKEVs": 103,
+            "RansomwareKnown": 7,
+            "NumProducts": 45
+        },
+        {
+            "Rank": 3,
+            "Vendor": "Apple",
+            "TotalKEVs": 96,
+            "RansomwareKnown": 0,
+            "NumProducts": 9
+        },
+        {
+            "Rank": 4,
+            "Vendor": "Adobe",
+            "TotalKEVs": 83,
+            "RansomwareKnown": 11,
+            "NumProducts": 14
+        },
+        {
+            "Rank": 5,
+            "Vendor": "Google",
+            "TotalKEVs": 77,
+            "RansomwareKnown": 0,
+            "NumProducts": 26
+        }
+    ],
+    "VendorSearches": {
+        "Microsoft": [
+            {
+                "cveID": "CVE-2026-124194",
+                "product": "Office",
+                "dateAdded": "2026-11-10",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2026-96951",
+                "product": "Windows",
+                "dateAdded": "2026-10-13",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2026-65660",
+                "product": "SharePoint",
+                "dateAdded": "2026-09-25",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2026-81963",
+                "product": "Windows",
+                "dateAdded": "2026-09-08",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2026-85880",
+                "product": "Windows",
+                "dateAdded": "2026-09-08",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2019-1068",
+                "product": "SQL Server",
+                "dateAdded": "2026-08-26",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2026-33824",
+                "product": "Internet Key Exchange (IKE) Service Extensions",
+                "dateAdded": "2026-08-18",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2026-55040",
+                "product": "SharePoint",
+                "dateAdded": "2026-08-18",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2026-68820",
+                "product": "Windows Ancillary Function Driver for WinSock ",
+                "dateAdded": "2026-08-11",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2026-50522",
+                "product": "SharePoint",
+                "dateAdded": "2026-07-22",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2026-58644",
+                "product": "SharePoint",
+                "dateAdded": "2026-07-16",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2026-56155",
+                "product": "Active Directory Federation Services",
+                "dateAdded": "2026-07-14",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2026-56164",
+                "product": "SharePoint Server",
+                "dateAdded": "2026-07-14",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2026-45659",
+                "product": "SharePoint Server",
+                "dateAdded": "2026-07-01",
+                "Ransomware": "Known"
+            },
+            {
+                "cveID": "CVE-2008-4250",
+                "product": "Windows",
+                "dateAdded": "2026-05-20",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2009-1537",
+                "product": "DirectX",
+                "dateAdded": "2026-05-20",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2010-0249",
+                "product": "Internet Explorer",
+                "dateAdded": "2026-05-20",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2010-0806",
+                "product": "Internet Explorer",
+                "dateAdded": "2026-05-20",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2026-41091",
+                "product": "Defender",
+                "dateAdded": "2026-05-20",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2026-45498",
+                "product": "Defender",
+                "dateAdded": "2026-05-20",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2026-42897",
+                "product": "Microsoft",
+                "dateAdded": "2026-05-15",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2026-32202",
+                "product": "Windows",
+                "dateAdded": "2026-04-28",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2026-33825",
+                "product": "Defender",
+                "dateAdded": "2026-04-22",
+                "Ransomware": "Known"
+            },
+            {
+                "cveID": "CVE-2009-0238",
+                "product": "Office",
+                "dateAdded": "2026-04-14",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2026-32201",
+                "product": "SharePoint Server",
+                "dateAdded": "2026-04-14",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2012-1854",
+                "product": "Visual Basic for Applications (VBA)",
+                "dateAdded": "2026-04-13",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2025-60710",
+                "product": "Windows",
+                "dateAdded": "2026-04-13",
+                "Ransomware": "Known"
+            },
+            {
+                "cveID": "CVE-2023-21529",
+                "product": "Exchange Server",
+                "dateAdded": "2026-04-13",
+                "Ransomware": "Known"
+            },
+            {
+                "cveID": "CVE-2023-36424",
+                "product": "Windows",
+                "dateAdded": "2026-04-13",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2026-20963",
+                "product": "SharePoint",
+                "dateAdded": "2026-03-18",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2008-0015",
+                "product": "Windows",
+                "dateAdded": "2026-02-17",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2024-43468",
+                "product": "Configuration Manager",
+                "dateAdded": "2026-02-12",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2026-21513",
+                "product": "Windows",
+                "dateAdded": "2026-02-10",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2026-21525",
+                "product": "Windows",
+                "dateAdded": "2026-02-10",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2026-21510",
+                "product": "Windows",
+                "dateAdded": "2026-02-10",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2026-21533",
+                "product": "Windows",
+                "dateAdded": "2026-02-10",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2026-21519",
+                "product": "Windows",
+                "dateAdded": "2026-02-10",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2026-21514",
+                "product": "Office",
+                "dateAdded": "2026-02-10",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2026-21509",
+                "product": "Office",
+                "dateAdded": "2026-01-26",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2026-20805",
+                "product": "Windows",
+                "dateAdded": "2026-01-13",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2009-0556",
+                "product": "Office",
+                "dateAdded": "2026-01-07",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2025-62221",
+                "product": "Windows",
+                "dateAdded": "2025-12-09",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2025-62215",
+                "product": "Windows",
+                "dateAdded": "2025-11-12",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2025-59287",
+                "product": "Windows",
+                "dateAdded": "2025-10-24",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2025-33073",
+                "product": "Windows",
+                "dateAdded": "2025-10-20",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2025-24990",
+                "product": "Windows",
+                "dateAdded": "2025-10-14",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2025-59230",
+                "product": "Windows",
+                "dateAdded": "2025-10-14",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2010-3962",
+                "product": "Internet Explorer",
+                "dateAdded": "2025-10-06",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2021-43226",
+                "product": "Windows",
+                "dateAdded": "2025-10-06",
+                "Ransomware": "Known"
+            },
+            {
+                "cveID": "CVE-2013-3918",
+                "product": "Windows",
+                "dateAdded": "2025-10-06",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2011-3402",
+                "product": "Windows",
+                "dateAdded": "2025-10-06",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2007-0671",
+                "product": "Office",
+                "dateAdded": "2025-08-12",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2013-3893",
+                "product": "Internet Explorer",
+                "dateAdded": "2025-08-12",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2025-49704",
+                "product": "SharePoint",
+                "dateAdded": "2025-07-22",
+                "Ransomware": "Known"
+            },
+            {
+                "cveID": "CVE-2025-49706",
+                "product": "SharePoint",
+                "dateAdded": "2025-07-22",
+                "Ransomware": "Known"
+            },
+            {
+                "cveID": "CVE-2025-53770",
+                "product": "SharePoint",
+                "dateAdded": "2025-07-20",
+                "Ransomware": "Known"
+            },
+            {
+                "cveID": "CVE-2025-33053",
+                "product": "Windows",
+                "dateAdded": "2025-06-10",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2025-32709",
+                "product": "Windows",
+                "dateAdded": "2025-05-13",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2025-30397",
+                "product": "Windows",
+                "dateAdded": "2025-05-13",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2025-32706",
+                "product": "Windows",
+                "dateAdded": "2025-05-13",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2025-32701",
+                "product": "Windows",
+                "dateAdded": "2025-05-13",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2025-30400",
+                "product": "Windows",
+                "dateAdded": "2025-05-13",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2025-24054",
+                "product": "Windows",
+                "dateAdded": "2025-04-17",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2025-29824",
+                "product": "Windows",
+                "dateAdded": "2025-04-08",
+                "Ransomware": "Known"
+            },
+            {
+                "cveID": "CVE-2025-24993",
+                "product": "Windows",
+                "dateAdded": "2025-03-11",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2025-24991",
+                "product": "Windows",
+                "dateAdded": "2025-03-11",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2025-24985",
+                "product": "Windows",
+                "dateAdded": "2025-03-11",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2025-24984",
+                "product": "Windows",
+                "dateAdded": "2025-03-11",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2025-24983",
+                "product": "Windows",
+                "dateAdded": "2025-03-11",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2025-26633",
+                "product": "Windows",
+                "dateAdded": "2025-03-11",
+                "Ransomware": "Known"
+            },
+            {
+                "cveID": "CVE-2018-8639",
+                "product": "Windows",
+                "dateAdded": "2025-03-03",
+                "Ransomware": "Known"
+            },
+            {
+                "cveID": "CVE-2024-49035",
+                "product": "Partner Center",
+                "dateAdded": "2025-02-25",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2025-24989",
+                "product": "Power Pages",
+                "dateAdded": "2025-02-21",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2025-21418",
+                "product": "Windows",
+                "dateAdded": "2025-02-11",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2025-21391",
+                "product": "Windows",
+                "dateAdded": "2025-02-11",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2024-21413",
+                "product": "Office Outlook",
+                "dateAdded": "2025-02-06",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2024-29059",
+                "product": ".NET Framework",
+                "dateAdded": "2025-02-04",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2025-21335",
+                "product": "Windows",
+                "dateAdded": "2025-01-14",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2025-21334",
+                "product": "Windows",
+                "dateAdded": "2025-01-14",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2025-21333",
+                "product": "Windows",
+                "dateAdded": "2025-01-14",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2024-35250",
+                "product": "Windows",
+                "dateAdded": "2024-12-16",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2024-49138",
+                "product": "Windows",
+                "dateAdded": "2024-12-10",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2024-43451",
+                "product": "Windows",
+                "dateAdded": "2024-11-12",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2024-49039",
+                "product": "Windows",
+                "dateAdded": "2024-11-12",
+                "Ransomware": "Known"
+            },
+            {
+                "cveID": "CVE-2024-38094",
+                "product": "SharePoint",
+                "dateAdded": "2024-10-22",
+                "Ransomware": "Known"
+            },
+            {
+                "cveID": "CVE-2024-30088",
+                "product": "Windows ",
+                "dateAdded": "2024-10-15",
+                "Ransomware": "Known"
+            },
+            {
+                "cveID": "CVE-2024-43573",
+                "product": "Windows",
+                "dateAdded": "2024-10-08",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2024-43572",
+                "product": "Windows",
+                "dateAdded": "2024-10-08",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2020-0618",
+                "product": "SQL Server",
+                "dateAdded": "2024-09-18",
+                "Ransomware": "Known"
+            },
+            {
+                "cveID": "CVE-2024-43461",
+                "product": "Windows",
+                "dateAdded": "2024-09-16",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2024-38217",
+                "product": "Windows",
+                "dateAdded": "2024-09-10",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2024-38014",
+                "product": "Windows",
+                "dateAdded": "2024-09-10",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2024-38226",
+                "product": "Publisher",
+                "dateAdded": "2024-09-10",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2021-31196",
+                "product": "Exchange Server",
+                "dateAdded": "2024-08-21",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2024-38107",
+                "product": "Windows",
+                "dateAdded": "2024-08-13",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2024-38106",
+                "product": "Windows",
+                "dateAdded": "2024-08-13",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2024-38193",
+                "product": "Windows",
+                "dateAdded": "2024-08-13",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2024-38213",
+                "product": "Windows",
+                "dateAdded": "2024-08-13",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2024-38178",
+                "product": "Windows",
+                "dateAdded": "2024-08-13",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2024-38189",
+                "product": "Project",
+                "dateAdded": "2024-08-13",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2018-0824",
+                "product": "Windows",
+                "dateAdded": "2024-08-05",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2012-4792",
+                "product": "Internet Explorer",
+                "dateAdded": "2024-07-23",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2024-38080",
+                "product": "Windows ",
+                "dateAdded": "2024-07-09",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2024-38112",
+                "product": "Windows",
+                "dateAdded": "2024-07-09",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2024-26169",
+                "product": "Windows",
+                "dateAdded": "2024-06-13",
+                "Ransomware": "Known"
+            },
+            {
+                "cveID": "CVE-2024-30040",
+                "product": "Windows",
+                "dateAdded": "2024-05-14",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2024-30051",
+                "product": "DWM Core Library",
+                "dateAdded": "2024-05-14",
+                "Ransomware": "Known"
+            },
+            {
+                "cveID": "CVE-2024-29988",
+                "product": "SmartScreen Prompt",
+                "dateAdded": "2024-04-30",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2022-38028",
+                "product": "Windows",
+                "dateAdded": "2024-04-23",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2023-24955",
+                "product": "SharePoint Server",
+                "dateAdded": "2024-03-26",
+                "Ransomware": "Known"
+            },
+            {
+                "cveID": "CVE-2024-21338",
+                "product": "Windows",
+                "dateAdded": "2024-03-04",
+                "Ransomware": "Known"
+            },
+            {
+                "cveID": "CVE-2023-29360",
+                "product": "Streaming Service",
+                "dateAdded": "2024-02-29",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2024-21410",
+                "product": "Exchange Server",
+                "dateAdded": "2024-02-15",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2024-21412",
+                "product": "Windows",
+                "dateAdded": "2024-02-13",
+                "Ransomware": "Known"
+            },
+            {
+                "cveID": "CVE-2024-21351",
+                "product": "Windows",
+                "dateAdded": "2024-02-13",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2023-29357",
+                "product": "SharePoint Server",
+                "dateAdded": "2024-01-10",
+                "Ransomware": "Known"
+            },
+            {
+                "cveID": "CVE-2023-36584",
+                "product": "Windows",
+                "dateAdded": "2023-11-16",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2023-36033",
+                "product": "Windows",
+                "dateAdded": "2023-11-14",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2023-36025",
+                "product": "Windows",
+                "dateAdded": "2023-11-14",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2023-36036",
+                "product": "Windows",
+                "dateAdded": "2023-11-14",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2023-41763",
+                "product": "Skype for Business",
+                "dateAdded": "2023-10-10",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2023-36563",
+                "product": "WordPad",
+                "dateAdded": "2023-10-10",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2023-28229",
+                "product": "Windows CNG Key Isolation Service",
+                "dateAdded": "2023-10-04",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2023-36761",
+                "product": "Word",
+                "dateAdded": "2023-09-12",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2023-36802",
+                "product": "Streaming Service Proxy",
+                "dateAdded": "2023-09-12",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2023-38180",
+                "product": ".NET Core and Visual Studio",
+                "dateAdded": "2023-08-09",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2023-36884",
+                "product": "Windows",
+                "dateAdded": "2023-07-17",
+                "Ransomware": "Known"
+            },
+            {
+                "cveID": "CVE-2023-32046",
+                "product": "Windows",
+                "dateAdded": "2023-07-11",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2023-32049",
+                "product": "Windows",
+                "dateAdded": "2023-07-11",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2023-35311",
+                "product": "Outlook",
+                "dateAdded": "2023-07-11",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2023-36874",
+                "product": "Windows",
+                "dateAdded": "2023-07-11",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2016-0165",
+                "product": "Win32k",
+                "dateAdded": "2023-06-22",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2023-29336",
+                "product": "Win32k",
+                "dateAdded": "2023-05-09",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2023-28252",
+                "product": "Windows",
+                "dateAdded": "2023-04-11",
+                "Ransomware": "Known"
+            },
+            {
+                "cveID": "CVE-2019-1388",
+                "product": "Windows",
+                "dateAdded": "2023-04-07",
+                "Ransomware": "Known"
+            },
+            {
+                "cveID": "CVE-2013-3163",
+                "product": "Internet Explorer",
+                "dateAdded": "2023-03-30",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2023-23397",
+                "product": "Office",
+                "dateAdded": "2023-03-14",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2023-24880",
+                "product": "Windows",
+                "dateAdded": "2023-03-14",
+                "Ransomware": "Known"
+            },
+            {
+                "cveID": "CVE-2023-21715",
+                "product": "Office",
+                "dateAdded": "2023-02-14",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2023-23376",
+                "product": "Windows",
+                "dateAdded": "2023-02-14",
+                "Ransomware": "Known"
+            },
+            {
+                "cveID": "CVE-2023-21823",
+                "product": "Windows",
+                "dateAdded": "2023-02-14",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2022-41080",
+                "product": "Exchange Server",
+                "dateAdded": "2023-01-10",
+                "Ransomware": "Known"
+            },
+            {
+                "cveID": "CVE-2023-21674",
+                "product": "Windows",
+                "dateAdded": "2023-01-10",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2022-44698",
+                "product": "Defender",
+                "dateAdded": "2022-12-13",
+                "Ransomware": "Known"
+            },
+            {
+                "cveID": "CVE-2022-41049",
+                "product": "Windows",
+                "dateAdded": "2022-11-14",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2022-41091",
+                "product": "Windows",
+                "dateAdded": "2022-11-08",
+                "Ransomware": "Known"
+            },
+            {
+                "cveID": "CVE-2022-41073",
+                "product": "Windows",
+                "dateAdded": "2022-11-08",
+                "Ransomware": "Known"
+            },
+            {
+                "cveID": "CVE-2022-41125",
+                "product": "Windows",
+                "dateAdded": "2022-11-08",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2022-41128",
+                "product": "Windows",
+                "dateAdded": "2022-11-08",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2022-41033",
+                "product": "Windows COM+ Event System Service",
+                "dateAdded": "2022-10-11",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2022-41082",
+                "product": "Exchange Server",
+                "dateAdded": "2022-09-30",
+                "Ransomware": "Known"
+            },
+            {
+                "cveID": "CVE-2022-41040",
+                "product": "Exchange Server",
+                "dateAdded": "2022-09-30",
+                "Ransomware": "Known"
+            },
+            {
+                "cveID": "CVE-2010-2568",
+                "product": "Windows",
+                "dateAdded": "2022-09-15",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2022-37969",
+                "product": "Windows",
+                "dateAdded": "2022-09-14",
+                "Ransomware": "Known"
+            },
+            {
+                "cveID": "CVE-2022-26923",
+                "product": "Active Directory",
+                "dateAdded": "2022-08-18",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2022-21971",
+                "product": "Windows",
+                "dateAdded": "2022-08-18",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2022-34713",
+                "product": "Windows",
+                "dateAdded": "2022-08-09",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2022-22047",
+                "product": "Windows",
+                "dateAdded": "2022-07-12",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2022-26925",
+                "product": "Windows",
+                "dateAdded": "2022-07-01",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2022-30190",
+                "product": "Windows",
+                "dateAdded": "2022-06-14",
+                "Ransomware": "Known"
+            },
+            {
+                "cveID": "CVE-2013-1331",
+                "product": "Office",
+                "dateAdded": "2022-06-08",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2012-4969",
+                "product": "Internet Explorer",
+                "dateAdded": "2022-06-08",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2012-1889",
+                "product": "XML Core Services",
+                "dateAdded": "2022-06-08",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2012-0151",
+                "product": "Windows",
+                "dateAdded": "2022-06-08",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2010-2572",
+                "product": "PowerPoint",
+                "dateAdded": "2022-06-08",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2009-0563",
+                "product": "Office",
+                "dateAdded": "2022-06-08",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2009-0557",
+                "product": "Office",
+                "dateAdded": "2022-06-08",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2006-2492",
+                "product": "Word",
+                "dateAdded": "2022-06-08",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2016-3393",
+                "product": "Windows",
+                "dateAdded": "2022-05-25",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2016-7256",
+                "product": "Windows",
+                "dateAdded": "2022-05-25",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2016-0034",
+                "product": "Silverlight",
+                "dateAdded": "2022-05-25",
+                "Ransomware": "Known"
+            },
+            {
+                "cveID": "CVE-2015-0016",
+                "product": "Windows",
+                "dateAdded": "2022-05-25",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2015-0071",
+                "product": "Internet Explorer",
+                "dateAdded": "2022-05-25",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2015-2360",
+                "product": "Win32k",
+                "dateAdded": "2022-05-25",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2015-2425",
+                "product": "Internet Explorer",
+                "dateAdded": "2022-05-25",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2015-1769",
+                "product": "Windows",
+                "dateAdded": "2022-05-25",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2015-6175",
+                "product": "Windows",
+                "dateAdded": "2022-05-25",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2015-1671",
+                "product": "Windows",
+                "dateAdded": "2022-05-25",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2014-4148",
+                "product": "Windows",
+                "dateAdded": "2022-05-25",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2014-4123",
+                "product": "Internet Explorer",
+                "dateAdded": "2022-05-25",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2014-2817",
+                "product": "Internet Explorer",
+                "dateAdded": "2022-05-25",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2014-4077",
+                "product": "Input Method Editor (IME) Japanese",
+                "dateAdded": "2022-05-25",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2013-7331",
+                "product": "Internet Explorer",
+                "dateAdded": "2022-05-25",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2013-3896",
+                "product": "Silverlight",
+                "dateAdded": "2022-05-25",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2013-0074",
+                "product": "Silverlight",
+                "dateAdded": "2022-05-25",
+                "Ransomware": "Known"
+            },
+            {
+                "cveID": "CVE-2018-8611",
+                "product": "Windows",
+                "dateAdded": "2022-05-24",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2017-0147",
+                "product": "SMBv1 server",
+                "dateAdded": "2022-05-24",
+                "Ransomware": "Known"
+            },
+            {
+                "cveID": "CVE-2017-0022",
+                "product": "XML Core Services",
+                "dateAdded": "2022-05-24",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2017-0005",
+                "product": "Windows",
+                "dateAdded": "2022-05-24",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2017-0149",
+                "product": "Internet Explorer",
+                "dateAdded": "2022-05-24",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2017-0210",
+                "product": "Internet Explorer",
+                "dateAdded": "2022-05-24",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2017-8543",
+                "product": "Windows",
+                "dateAdded": "2022-05-24",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2016-0162",
+                "product": "Internet Explorer",
+                "dateAdded": "2022-05-24",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2016-3351",
+                "product": "Internet Explorer and Edge",
+                "dateAdded": "2022-05-24",
+                "Ransomware": "Known"
+            },
+            {
+                "cveID": "CVE-2016-3298",
+                "product": "Internet Explorer",
+                "dateAdded": "2022-05-24",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2020-1027",
+                "product": "Windows",
+                "dateAdded": "2022-05-23",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2020-0638",
+                "product": "Update Notification Manager",
+                "dateAdded": "2022-05-23",
+                "Ransomware": "Known"
+            },
+            {
+                "cveID": "CVE-2019-0676",
+                "product": "Internet Explorer",
+                "dateAdded": "2022-05-23",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2019-0703",
+                "product": "Windows",
+                "dateAdded": "2022-05-23",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2019-0880",
+                "product": "Windows",
+                "dateAdded": "2022-05-23",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2019-1385",
+                "product": "Windows",
+                "dateAdded": "2022-05-23",
+                "Ransomware": "Known"
+            },
+            {
+                "cveID": "CVE-2019-1130",
+                "product": "Windows",
+                "dateAdded": "2022-05-23",
+                "Ransomware": "Known"
+            },
+            {
+                "cveID": "CVE-2018-8589",
+                "product": "Win32k",
+                "dateAdded": "2022-05-23",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2014-4113",
+                "product": "Win32k",
+                "dateAdded": "2022-05-04",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2014-0322",
+                "product": "Internet Explorer",
+                "dateAdded": "2022-05-04",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2022-26904",
+                "product": "Windows",
+                "dateAdded": "2022-04-25",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2022-21919",
+                "product": "Windows",
+                "dateAdded": "2022-04-25",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2021-41357",
+                "product": "Win32k",
+                "dateAdded": "2022-04-25",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2021-40450",
+                "product": "Win32k",
+                "dateAdded": "2022-04-25",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2022-22718",
+                "product": "Windows",
+                "dateAdded": "2022-04-19",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2022-24521",
+                "product": "Windows",
+                "dateAdded": "2022-04-13",
+                "Ransomware": "Known"
+            },
+            {
+                "cveID": "CVE-2015-2502",
+                "product": "Internet Explorer",
+                "dateAdded": "2022-04-13",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2021-42287",
+                "product": "Active Directory",
+                "dateAdded": "2022-04-11",
+                "Ransomware": "Known"
+            },
+            {
+                "cveID": "CVE-2021-42278",
+                "product": "Active Directory",
+                "dateAdded": "2022-04-11",
+                "Ransomware": "Known"
+            },
+            {
+                "cveID": "CVE-2021-31166",
+                "product": "HTTP Protocol Stack",
+                "dateAdded": "2022-04-06",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2017-0148",
+                "product": "SMBv1 server",
+                "dateAdded": "2022-04-06",
+                "Ransomware": "Known"
+            },
+            {
+                "cveID": "CVE-2021-34484",
+                "product": "Windows",
+                "dateAdded": "2022-03-31",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2021-38646",
+                "product": "Office",
+                "dateAdded": "2022-03-28",
+                "Ransomware": "Known"
+            },
+            {
+                "cveID": "CVE-2021-34486",
+                "product": "Windows",
+                "dateAdded": "2022-03-28",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2018-8440",
+                "product": "Windows",
+                "dateAdded": "2022-03-28",
+                "Ransomware": "Known"
+            },
+            {
+                "cveID": "CVE-2018-8406",
+                "product": "DirectX Graphics Kernel (DXGKRNL)",
+                "dateAdded": "2022-03-28",
+                "Ransomware": "Known"
+            },
+            {
+                "cveID": "CVE-2018-8405",
+                "product": "DirectX Graphics Kernel (DXGKRNL)",
+                "dateAdded": "2022-03-28",
+                "Ransomware": "Known"
+            },
+            {
+                "cveID": "CVE-2017-0213",
+                "product": "Windows",
+                "dateAdded": "2022-03-28",
+                "Ransomware": "Known"
+            },
+            {
+                "cveID": "CVE-2017-0059",
+                "product": "Internet Explorer",
+                "dateAdded": "2022-03-28",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2017-0037",
+                "product": "Edge and Internet Explorer",
+                "dateAdded": "2022-03-28",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2016-7201",
+                "product": "Edge",
+                "dateAdded": "2022-03-28",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2016-7200",
+                "product": "Edge",
+                "dateAdded": "2022-03-28",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2016-0189",
+                "product": "Internet Explorer",
+                "dateAdded": "2022-03-28",
+                "Ransomware": "Known"
+            },
+            {
+                "cveID": "CVE-2016-0151",
+                "product": "Client-Server Run-time Subsystem (CSRSS)",
+                "dateAdded": "2022-03-28",
+                "Ransomware": "Known"
+            },
+            {
+                "cveID": "CVE-2016-0040",
+                "product": "Windows",
+                "dateAdded": "2022-03-28",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2015-2426",
+                "product": "Windows",
+                "dateAdded": "2022-03-28",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2015-2419",
+                "product": "Internet Explorer",
+                "dateAdded": "2022-03-28",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2015-1770",
+                "product": "Office",
+                "dateAdded": "2022-03-28",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2013-3660",
+                "product": "Win32k",
+                "dateAdded": "2022-03-28",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2013-2551",
+                "product": "Internet Explorer",
+                "dateAdded": "2022-03-28",
+                "Ransomware": "Known"
+            },
+            {
+                "cveID": "CVE-2012-2539",
+                "product": "Word",
+                "dateAdded": "2022-03-28",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2011-2005",
+                "product": "Ancillary Function Driver (afd.sys)",
+                "dateAdded": "2022-03-28",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2010-4398",
+                "product": "Windows",
+                "dateAdded": "2022-03-28",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2022-21999",
+                "product": "Windows",
+                "dateAdded": "2022-03-25",
+                "Ransomware": "Known"
+            },
+            {
+                "cveID": "CVE-2019-0903",
+                "product": "Graphics Device Interface (GDI)",
+                "dateAdded": "2022-03-25",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2018-8414",
+                "product": "Windows",
+                "dateAdded": "2022-03-25",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2018-8373",
+                "product": "Internet Explorer Scripting Engine",
+                "dateAdded": "2022-03-25",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2017-0146",
+                "product": "Windows",
+                "dateAdded": "2022-03-25",
+                "Ransomware": "Known"
+            },
+            {
+                "cveID": "CVE-2014-6332",
+                "product": "Windows",
+                "dateAdded": "2022-03-25",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2014-6324",
+                "product": "Kerberos Key Distribution Center (KDC)",
+                "dateAdded": "2022-03-25",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2019-1405",
+                "product": "Windows",
+                "dateAdded": "2022-03-15",
+                "Ransomware": "Known"
+            },
+            {
+                "cveID": "CVE-2019-1322",
+                "product": "Windows",
+                "dateAdded": "2022-03-15",
+                "Ransomware": "Known"
+            },
+            {
+                "cveID": "CVE-2019-1315",
+                "product": "Windows",
+                "dateAdded": "2022-03-15",
+                "Ransomware": "Known"
+            },
+            {
+                "cveID": "CVE-2019-1253",
+                "product": "Windows",
+                "dateAdded": "2022-03-15",
+                "Ransomware": "Known"
+            },
+            {
+                "cveID": "CVE-2019-1132",
+                "product": "Win32k",
+                "dateAdded": "2022-03-15",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2019-1129",
+                "product": "Windows",
+                "dateAdded": "2022-03-15",
+                "Ransomware": "Known"
+            },
+            {
+                "cveID": "CVE-2019-1069",
+                "product": "Task Scheduler",
+                "dateAdded": "2022-03-15",
+                "Ransomware": "Known"
+            },
+            {
+                "cveID": "CVE-2019-1064",
+                "product": "Windows",
+                "dateAdded": "2022-03-15",
+                "Ransomware": "Known"
+            },
+            {
+                "cveID": "CVE-2019-0841",
+                "product": "Windows",
+                "dateAdded": "2022-03-15",
+                "Ransomware": "Known"
+            },
+            {
+                "cveID": "CVE-2019-0543",
+                "product": "Windows",
+                "dateAdded": "2022-03-15",
+                "Ransomware": "Known"
+            },
+            {
+                "cveID": "CVE-2018-8120",
+                "product": "Win32k",
+                "dateAdded": "2022-03-15",
+                "Ransomware": "Known"
+            },
+            {
+                "cveID": "CVE-2017-0101",
+                "product": "Windows",
+                "dateAdded": "2022-03-15",
+                "Ransomware": "Known"
+            },
+            {
+                "cveID": "CVE-2016-3309",
+                "product": "Windows",
+                "dateAdded": "2022-03-15",
+                "Ransomware": "Known"
+            },
+            {
+                "cveID": "CVE-2015-2546",
+                "product": "Win32k",
+                "dateAdded": "2022-03-15",
+                "Ransomware": "Known"
+            },
+            {
+                "cveID": "CVE-2021-41379",
+                "product": "Windows",
+                "dateAdded": "2022-03-03",
+                "Ransomware": "Known"
+            },
+            {
+                "cveID": "CVE-2019-1297",
+                "product": "Excel",
+                "dateAdded": "2022-03-03",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2018-8581",
+                "product": "Exchange Server",
+                "dateAdded": "2022-03-03",
+                "Ransomware": "Known"
+            },
+            {
+                "cveID": "CVE-2017-8540",
+                "product": "Malware Protection Engine",
+                "dateAdded": "2022-03-03",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2017-11826",
+                "product": "Office",
+                "dateAdded": "2022-03-03",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2017-0261",
+                "product": "Office",
+                "dateAdded": "2022-03-03",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2017-0001",
+                "product": "Graphics Device Interface (GDI)",
+                "dateAdded": "2022-03-03",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2016-7262",
+                "product": "Excel",
+                "dateAdded": "2022-03-03",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2016-7193",
+                "product": "Office",
+                "dateAdded": "2022-03-03",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2016-0099",
+                "product": "Windows",
+                "dateAdded": "2022-03-03",
+                "Ransomware": "Known"
+            },
+            {
+                "cveID": "CVE-2015-2545",
+                "product": "Office",
+                "dateAdded": "2022-03-03",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2015-2424",
+                "product": "PowerPoint",
+                "dateAdded": "2022-03-03",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2015-2387",
+                "product": "ATM Font Driver",
+                "dateAdded": "2022-03-03",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2015-1701",
+                "product": "Win32k",
+                "dateAdded": "2022-03-03",
+                "Ransomware": "Known"
+            },
+            {
+                "cveID": "CVE-2015-1642",
+                "product": "Office",
+                "dateAdded": "2022-03-03",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2014-4114",
+                "product": "Windows",
+                "dateAdded": "2022-03-03",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2013-5065",
+                "product": "Windows",
+                "dateAdded": "2022-03-03",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2013-3897",
+                "product": "Internet Explorer",
+                "dateAdded": "2022-03-03",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2013-1347",
+                "product": "Internet Explorer",
+                "dateAdded": "2022-03-03",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2012-1856",
+                "product": "Office",
+                "dateAdded": "2022-03-03",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2011-1889",
+                "product": "Forefront Threat Management Gateway (TMG)",
+                "dateAdded": "2022-03-03",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2010-3333",
+                "product": "Office",
+                "dateAdded": "2022-03-03",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2010-0232",
+                "product": "Windows",
+                "dateAdded": "2022-03-03",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2009-3129",
+                "product": "Excel",
+                "dateAdded": "2022-03-03",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2009-1123",
+                "product": "Windows",
+                "dateAdded": "2022-03-03",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2004-0210",
+                "product": "Windows",
+                "dateAdded": "2022-03-03",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2002-0367",
+                "product": "Windows",
+                "dateAdded": "2022-03-03",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2017-8570",
+                "product": "Office",
+                "dateAdded": "2022-02-25",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2017-0222",
+                "product": "Internet Explorer",
+                "dateAdded": "2022-02-25",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2014-6352",
+                "product": "Windows",
+                "dateAdded": "2022-02-25",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2019-0752",
+                "product": "Internet Explorer",
+                "dateAdded": "2022-02-15",
+                "Ransomware": "Known"
+            },
+            {
+                "cveID": "CVE-2018-8174",
+                "product": "Windows",
+                "dateAdded": "2022-02-15",
+                "Ransomware": "Known"
+            },
+            {
+                "cveID": "CVE-2014-1761",
+                "product": "Word",
+                "dateAdded": "2022-02-15",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2013-3906",
+                "product": "Graphics Component",
+                "dateAdded": "2022-02-15",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2021-36934",
+                "product": "Windows",
+                "dateAdded": "2022-02-10",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2020-0796",
+                "product": "SMBv3",
+                "dateAdded": "2022-02-10",
+                "Ransomware": "Known"
+            },
+            {
+                "cveID": "CVE-2017-8464",
+                "product": "Windows",
+                "dateAdded": "2022-02-10",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2017-0263",
+                "product": "Win32k",
+                "dateAdded": "2022-02-10",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2017-0262",
+                "product": "Office",
+                "dateAdded": "2022-02-10",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2017-0145",
+                "product": "SMBv1",
+                "dateAdded": "2022-02-10",
+                "Ransomware": "Known"
+            },
+            {
+                "cveID": "CVE-2017-0144",
+                "product": "SMBv1",
+                "dateAdded": "2022-02-10",
+                "Ransomware": "Known"
+            },
+            {
+                "cveID": "CVE-2015-1635",
+                "product": "HTTP.sys",
+                "dateAdded": "2022-02-10",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2022-21882",
+                "product": "Win32k",
+                "dateAdded": "2022-02-04",
+                "Ransomware": "Known"
+            },
+            {
+                "cveID": "CVE-2020-0787",
+                "product": "Windows",
+                "dateAdded": "2022-01-28",
+                "Ransomware": "Known"
+            },
+            {
+                "cveID": "CVE-2014-1776",
+                "product": "Internet Explorer",
+                "dateAdded": "2022-01-28",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2018-8453",
+                "product": "Win32k",
+                "dateAdded": "2022-01-21",
+                "Ransomware": "Known"
+            },
+            {
+                "cveID": "CVE-2021-33766",
+                "product": "Exchange Server",
+                "dateAdded": "2022-01-18",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2019-1458",
+                "product": "Win32k",
+                "dateAdded": "2022-01-10",
+                "Ransomware": "Known"
+            },
+            {
+                "cveID": "CVE-2013-3900",
+                "product": "WinVerifyTrust function",
+                "dateAdded": "2022-01-10",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2021-43890",
+                "product": "Windows",
+                "dateAdded": "2021-12-15",
+                "Ransomware": "Known"
+            },
+            {
+                "cveID": "CVE-2021-40449",
+                "product": "Windows",
+                "dateAdded": "2021-11-17",
+                "Ransomware": "Known"
+            },
+            {
+                "cveID": "CVE-2021-42321",
+                "product": "Exchange",
+                "dateAdded": "2021-11-17",
+                "Ransomware": "Known"
+            },
+            {
+                "cveID": "CVE-2021-42292",
+                "product": "Office",
+                "dateAdded": "2021-11-17",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2014-1812",
+                "product": "Windows",
+                "dateAdded": "2021-11-03",
+                "Ransomware": "Known"
+            },
+            {
+                "cveID": "CVE-2021-38647",
+                "product": "Open Management Infrastructure (OMI)",
+                "dateAdded": "2021-11-03",
+                "Ransomware": "Known"
+            },
+            {
+                "cveID": "CVE-2016-0167",
+                "product": "Win32k",
+                "dateAdded": "2021-11-03",
+                "Ransomware": "Known"
+            },
+            {
+                "cveID": "CVE-2020-0878",
+                "product": "Edge and Internet Explorer",
+                "dateAdded": "2021-11-03",
+                "Ransomware": "Known"
+            },
+            {
+                "cveID": "CVE-2021-31955",
+                "product": "Windows",
+                "dateAdded": "2021-11-03",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2021-1647",
+                "product": "Defender",
+                "dateAdded": "2021-11-03",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2021-33739",
+                "product": "Windows",
+                "dateAdded": "2021-11-03",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2016-0185",
+                "product": "Windows",
+                "dateAdded": "2021-11-03",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2020-0683",
+                "product": "Windows",
+                "dateAdded": "2021-11-03",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2020-17087",
+                "product": "Windows",
+                "dateAdded": "2021-11-03",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2021-33742",
+                "product": "Windows",
+                "dateAdded": "2021-11-03",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2021-31199",
+                "product": "Enhanced Cryptographic Provider",
+                "dateAdded": "2021-11-03",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2021-33771",
+                "product": "Windows",
+                "dateAdded": "2021-11-03",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2021-31956",
+                "product": "Windows",
+                "dateAdded": "2021-11-03",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2021-31201",
+                "product": "Enhanced Cryptographic Provider",
+                "dateAdded": "2021-11-03",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2021-31979",
+                "product": "Windows",
+                "dateAdded": "2021-11-03",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2020-0938",
+                "product": "Windows",
+                "dateAdded": "2021-11-03",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2020-17144",
+                "product": "Exchange Server",
+                "dateAdded": "2021-11-03",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2020-0986",
+                "product": "Windows",
+                "dateAdded": "2021-11-03",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2020-1020",
+                "product": "Windows",
+                "dateAdded": "2021-11-03",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2021-38645",
+                "product": "Open Management Infrastructure (OMI)",
+                "dateAdded": "2021-11-03",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2021-34523",
+                "product": "Exchange Server",
+                "dateAdded": "2021-11-03",
+                "Ransomware": "Known"
+            },
+            {
+                "cveID": "CVE-2017-7269",
+                "product": "Internet Information Services (IIS)",
+                "dateAdded": "2021-11-03",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2021-36948",
+                "product": "Windows",
+                "dateAdded": "2021-11-03",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2021-38649",
+                "product": "Open Management Infrastructure (OMI)",
+                "dateAdded": "2021-11-03",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2020-0688",
+                "product": "Exchange Server",
+                "dateAdded": "2021-11-03",
+                "Ransomware": "Known"
+            },
+            {
+                "cveID": "CVE-2017-0143",
+                "product": "Windows",
+                "dateAdded": "2021-11-03",
+                "Ransomware": "Known"
+            },
+            {
+                "cveID": "CVE-2016-7255",
+                "product": "Win32k",
+                "dateAdded": "2021-11-03",
+                "Ransomware": "Known"
+            },
+            {
+                "cveID": "CVE-2019-0708",
+                "product": "Remote Desktop Services",
+                "dateAdded": "2021-11-03",
+                "Ransomware": "Known"
+            },
+            {
+                "cveID": "CVE-2021-34473",
+                "product": "Exchange Server",
+                "dateAdded": "2021-11-03",
+                "Ransomware": "Known"
+            },
+            {
+                "cveID": "CVE-2020-1464",
+                "product": "Windows",
+                "dateAdded": "2021-11-03",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2021-1732",
+                "product": "Win32k",
+                "dateAdded": "2021-11-03",
+                "Ransomware": "Known"
+            },
+            {
+                "cveID": "CVE-2021-34527",
+                "product": "Windows",
+                "dateAdded": "2021-11-03",
+                "Ransomware": "Known"
+            },
+            {
+                "cveID": "CVE-2021-31207",
+                "product": "Exchange Server",
+                "dateAdded": "2021-11-03",
+                "Ransomware": "Known"
+            },
+            {
+                "cveID": "CVE-2019-0803",
+                "product": "Win32k",
+                "dateAdded": "2021-11-03",
+                "Ransomware": "Known"
+            },
+            {
+                "cveID": "CVE-2020-1040",
+                "product": "Hyper-V RemoteFX",
+                "dateAdded": "2021-11-03",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2021-28310",
+                "product": "Win32k",
+                "dateAdded": "2021-11-03",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2020-1350",
+                "product": "Windows",
+                "dateAdded": "2021-11-03",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2021-26411",
+                "product": "Internet Explorer",
+                "dateAdded": "2021-11-03",
+                "Ransomware": "Known"
+            },
+            {
+                "cveID": "CVE-2019-0859",
+                "product": "Win32k",
+                "dateAdded": "2021-11-03",
+                "Ransomware": "Known"
+            },
+            {
+                "cveID": "CVE-2021-40444",
+                "product": "MSHTML",
+                "dateAdded": "2021-11-03",
+                "Ransomware": "Known"
+            },
+            {
+                "cveID": "CVE-2017-8759",
+                "product": ".NET Framework",
+                "dateAdded": "2021-11-03",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2018-8653",
+                "product": "Internet Explorer",
+                "dateAdded": "2021-11-03",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2019-0797",
+                "product": "Win32k",
+                "dateAdded": "2021-11-03",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2021-36942",
+                "product": "Windows",
+                "dateAdded": "2021-11-03",
+                "Ransomware": "Known"
+            },
+            {
+                "cveID": "CVE-2019-1215",
+                "product": "Windows",
+                "dateAdded": "2021-11-03",
+                "Ransomware": "Known"
+            },
+            {
+                "cveID": "CVE-2018-0798",
+                "product": "Office",
+                "dateAdded": "2021-11-03",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2018-0802",
+                "product": "Office",
+                "dateAdded": "2021-11-03",
+                "Ransomware": "Known"
+            },
+            {
+                "cveID": "CVE-2012-0158",
+                "product": "MSCOMCTL.OCX",
+                "dateAdded": "2021-11-03",
+                "Ransomware": "Known"
+            },
+            {
+                "cveID": "CVE-2015-1641",
+                "product": "Office",
+                "dateAdded": "2021-11-03",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2021-27085",
+                "product": "Internet Explorer",
+                "dateAdded": "2021-11-03",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2019-0541",
+                "product": "MSHTML",
+                "dateAdded": "2021-11-03",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2017-11882",
+                "product": "Office",
+                "dateAdded": "2021-11-03",
+                "Ransomware": "Known"
+            },
+            {
+                "cveID": "CVE-2020-0674",
+                "product": "Internet Explorer",
+                "dateAdded": "2021-11-03",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2021-27059",
+                "product": "Office",
+                "dateAdded": "2021-11-03",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2019-1367",
+                "product": "Internet Explorer",
+                "dateAdded": "2021-11-03",
+                "Ransomware": "Known"
+            },
+            {
+                "cveID": "CVE-2017-0199",
+                "product": "Office and WordPad",
+                "dateAdded": "2021-11-03",
+                "Ransomware": "Known"
+            },
+            {
+                "cveID": "CVE-2020-1380",
+                "product": "Internet Explorer",
+                "dateAdded": "2021-11-03",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2019-1429",
+                "product": "Internet Explorer",
+                "dateAdded": "2021-11-03",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2017-11774",
+                "product": "Office",
+                "dateAdded": "2021-11-03",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2020-0968",
+                "product": "Internet Explorer",
+                "dateAdded": "2021-11-03",
+                "Ransomware": "Known"
+            },
+            {
+                "cveID": "CVE-2020-1472",
+                "product": "Netlogon",
+                "dateAdded": "2021-11-03",
+                "Ransomware": "Known"
+            },
+            {
+                "cveID": "CVE-2021-26855",
+                "product": "Exchange Server",
+                "dateAdded": "2021-11-03",
+                "Ransomware": "Known"
+            },
+            {
+                "cveID": "CVE-2021-26858",
+                "product": "Exchange Server",
+                "dateAdded": "2021-11-03",
+                "Ransomware": "Known"
+            },
+            {
+                "cveID": "CVE-2021-27065",
+                "product": "Exchange Server",
+                "dateAdded": "2021-11-03",
+                "Ransomware": "Known"
+            },
+            {
+                "cveID": "CVE-2020-1054",
+                "product": "Win32k",
+                "dateAdded": "2021-11-03",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2021-1675",
+                "product": "Windows",
+                "dateAdded": "2021-11-03",
+                "Ransomware": "Known"
+            },
+            {
+                "cveID": "CVE-2021-34448",
+                "product": "Windows",
+                "dateAdded": "2021-11-03",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2020-0601",
+                "product": "Windows",
+                "dateAdded": "2021-11-03",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2019-0604",
+                "product": "SharePoint",
+                "dateAdded": "2021-11-03",
+                "Ransomware": "Known"
+            },
+            {
+                "cveID": "CVE-2020-0646",
+                "product": ".NET Framework",
+                "dateAdded": "2021-11-03",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2019-0808",
+                "product": "Win32k",
+                "dateAdded": "2021-11-03",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2021-26857",
+                "product": "Exchange Server",
+                "dateAdded": "2021-11-03",
+                "Ransomware": "Known"
+            },
+            {
+                "cveID": "CVE-2020-1147",
+                "product": ".NET Framework, SharePoint, Visual Studio",
+                "dateAdded": "2021-11-03",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2019-1214",
+                "product": "Windows",
+                "dateAdded": "2021-11-03",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2016-3235",
+                "product": "Office",
+                "dateAdded": "2021-11-03",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2019-0863",
+                "product": "Windows",
+                "dateAdded": "2021-11-03",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2021-36955",
+                "product": "Windows",
+                "dateAdded": "2021-11-03",
+                "Ransomware": "Known"
+            },
+            {
+                "cveID": "CVE-2021-38648",
+                "product": "Open Management Infrastructure (OMI)",
+                "dateAdded": "2021-11-03",
+                "Ransomware": "Unknown"
+            }
+        ],
+        "Cisco": [
+            {
+                "cveID": "CVE-2026-20320",
+                "product": "BroadWorks",
+                "dateAdded": "2026-11-10",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2026-76418",
+                "product": "Secure Firewall ASA Software and Cisco Secure FTD Software",
+                "dateAdded": "2026-10-29",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2026-76519",
+                "product": "Secure Email Gateway",
+                "dateAdded": "2026-10-14",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2026-76504",
+                "product": "Catalyst SD-WAN Manager",
+                "dateAdded": "2026-09-30",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2026-76460",
+                "product": "Identity Services Engine",
+                "dateAdded": "2026-09-16",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2026-76461",
+                "product": "Secure Email Gateway",
+                "dateAdded": "2026-09-14",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2026-20079",
+                "product": "Secure Firewall Management Center (FMC) and Security Cloud Control (SCC) Firewall Management",
+                "dateAdded": "2026-09-09",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2026-20349",
+                "product": "Secure Firewall Adaptive Security Appliance (ASA) and Secure Firewall Threat Defense (FTD) ",
+                "dateAdded": "2026-08-11",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2026-20316",
+                "product": "Secure Firewall Management Center (FMC)",
+                "dateAdded": "2026-07-29",
+                "Ransomware": "Known"
+            },
+            {
+                "cveID": "CVE-2008-4128",
+                "product": "IOS",
+                "dateAdded": "2026-07-13",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2026-20230",
+                "product": "Unified Communications Manager",
+                "dateAdded": "2026-06-25",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2026-20262",
+                "product": "Catalyst SD-WAN Manager",
+                "dateAdded": "2026-06-15",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2026-20245",
+                "product": "Catalyst SD-WAN Manager",
+                "dateAdded": "2026-06-09",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2026-20182",
+                "product": "Catalyst SD-WAN",
+                "dateAdded": "2026-05-14",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2026-20122",
+                "product": "Catalyst SD-WAN Manger",
+                "dateAdded": "2026-04-20",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2026-20133",
+                "product": "Catalyst SD-WAN Manager",
+                "dateAdded": "2026-04-20",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2026-20128",
+                "product": "Catalyst SD-WAN Manager",
+                "dateAdded": "2026-04-20",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2026-20131",
+                "product": "Secure Firewall Management Center (FMC)",
+                "dateAdded": "2026-03-19",
+                "Ransomware": "Known"
+            },
+            {
+                "cveID": "CVE-2022-20775",
+                "product": "SD-WAN",
+                "dateAdded": "2026-02-25",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2026-20127",
+                "product": "Catalyst SD-WAN Controller and Manager",
+                "dateAdded": "2026-02-25",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2026-20045",
+                "product": "Unified Communications Manager",
+                "dateAdded": "2026-01-21",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2025-20393",
+                "product": "Multiple Products",
+                "dateAdded": "2025-12-17",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2025-20352",
+                "product": "IOS and IOS XE",
+                "dateAdded": "2025-09-29",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2025-20362",
+                "product": "Secure Firewall Adaptive Security Appliance and Secure Firewall Threat Defense",
+                "dateAdded": "2025-09-25",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2025-20333",
+                "product": "Secure Firewall Adaptive Security Appliance and Secure Firewall Threat Defense",
+                "dateAdded": "2025-09-25",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2025-20337",
+                "product": "Identity Services Engine",
+                "dateAdded": "2025-07-28",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2025-20281",
+                "product": "Identity Services Engine",
+                "dateAdded": "2025-07-28",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2024-20439",
+                "product": "Smart Licensing Utility",
+                "dateAdded": "2025-03-31",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2023-20118",
+                "product": "Small Business RV Series Routers",
+                "dateAdded": "2025-03-03",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2014-2120",
+                "product": "Adaptive Security Appliance (ASA)",
+                "dateAdded": "2024-11-12",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2024-20481",
+                "product": "Adaptive Security Appliance (ASA) and Firepower Threat Defense (FTD)",
+                "dateAdded": "2024-10-24",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2024-20399",
+                "product": "NX-OS",
+                "dateAdded": "2024-07-02",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2024-20359",
+                "product": "Adaptive Security Appliance (ASA) and Firepower Threat Defense (FTD)",
+                "dateAdded": "2024-04-24",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2024-20353",
+                "product": "Adaptive Security Appliance (ASA) and Firepower Threat Defense (FTD)",
+                "dateAdded": "2024-04-24",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2020-3259",
+                "product": "Adaptive Security Appliance (ASA) and Firepower Threat Defense (FTD)",
+                "dateAdded": "2024-02-15",
+                "Ransomware": "Known"
+            },
+            {
+                "cveID": "CVE-2023-20273",
+                "product": "Cisco IOS XE Web UI",
+                "dateAdded": "2023-10-23",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2023-20198",
+                "product": "IOS XE Web UI",
+                "dateAdded": "2023-10-16",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2023-20109",
+                "product": "IOS and IOS XE",
+                "dateAdded": "2023-10-10",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2023-20269",
+                "product": "Adaptive Security Appliance and Firepower Threat Defense",
+                "dateAdded": "2023-09-13",
+                "Ransomware": "Known"
+            },
+            {
+                "cveID": "CVE-2004-1464",
+                "product": "IOS",
+                "dateAdded": "2023-05-19",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2016-6415",
+                "product": "IOS, IOS XR, and IOS XE",
+                "dateAdded": "2023-05-19",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2017-6742",
+                "product": "IOS and IOS XE Software",
+                "dateAdded": "2023-04-19",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2020-3433",
+                "product": "AnyConnect Secure",
+                "dateAdded": "2022-10-24",
+                "Ransomware": "Known"
+            },
+            {
+                "cveID": "CVE-2020-3153",
+                "product": "AnyConnect Secure",
+                "dateAdded": "2022-10-24",
+                "Ransomware": "Known"
+            },
+            {
+                "cveID": "CVE-2019-15271",
+                "product": "RV Series Routers",
+                "dateAdded": "2022-06-08",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2016-6366",
+                "product": "Adaptive Security Appliance (ASA)",
+                "dateAdded": "2022-05-24",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2016-6367",
+                "product": "Adaptive Security Appliance (ASA)",
+                "dateAdded": "2022-05-24",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2022-20821",
+                "product": "IOS XR",
+                "dateAdded": "2022-05-23",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2018-0147",
+                "product": "Secure Access Control System (ACS)",
+                "dateAdded": "2022-03-25",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2018-0125",
+                "product": "VPN Routers",
+                "dateAdded": "2022-03-25",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2017-3881",
+                "product": "IOS and IOS XE",
+                "dateAdded": "2022-03-25",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2015-0666",
+                "product": "Prime Data Center Network Manager (DCNM)",
+                "dateAdded": "2022-03-25",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2010-3035",
+                "product": "IOS XR",
+                "dateAdded": "2022-03-25",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2009-2055",
+                "product": "IOS XR",
+                "dateAdded": "2022-03-25",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2022-20708",
+                "product": "Small Business RV160, RV260, RV340, and RV345 Series Routers",
+                "dateAdded": "2022-03-03",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2022-20703",
+                "product": "Small Business RV160, RV260, RV340, and RV345 Series Routers",
+                "dateAdded": "2022-03-03",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2022-20701",
+                "product": "Small Business RV160, RV260, RV340, and RV345 Series Routers",
+                "dateAdded": "2022-03-03",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2022-20700",
+                "product": "Small Business RV160, RV260, RV340, and RV345 Series Routers",
+                "dateAdded": "2022-03-03",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2022-20699",
+                "product": "Small Business RV160, RV260, RV340, and RV345 Series Routers",
+                "dateAdded": "2022-03-03",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2019-1652",
+                "product": "Small Business RV320 and RV325 Dual Gigabit WAN VPN Routers",
+                "dateAdded": "2022-03-03",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2018-0180",
+                "product": "IOS Software",
+                "dateAdded": "2022-03-03",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2018-0179",
+                "product": "IOS Software",
+                "dateAdded": "2022-03-03",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2018-0175",
+                "product": "IOS, XR, and XE Software",
+                "dateAdded": "2022-03-03",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2018-0174",
+                "product": "IOS XE Software",
+                "dateAdded": "2022-03-03",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2018-0173",
+                "product": "IOS and IOS XE Software",
+                "dateAdded": "2022-03-03",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2018-0172",
+                "product": "IOS and IOS XE Software",
+                "dateAdded": "2022-03-03",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2018-0167",
+                "product": "IOS, XR, and XE Software",
+                "dateAdded": "2022-03-03",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2018-0161",
+                "product": "IOS Software",
+                "dateAdded": "2022-03-03",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2018-0159",
+                "product": "IOS Software and Cisco IOS XE Software",
+                "dateAdded": "2022-03-03",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2018-0158",
+                "product": "IOS Software and Cisco IOS XE Software",
+                "dateAdded": "2022-03-03",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2018-0156",
+                "product": "IOS Software and Cisco IOS XE Software",
+                "dateAdded": "2022-03-03",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2018-0155",
+                "product": "Catalyst 4500 Series Switches and Cisco Catalyst 4500-X Series Switches",
+                "dateAdded": "2022-03-03",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2018-0154",
+                "product": "IOS Software",
+                "dateAdded": "2022-03-03",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2018-0151",
+                "product": "IOS and IOS XE Software",
+                "dateAdded": "2022-03-03",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2017-6744",
+                "product": "IOS software",
+                "dateAdded": "2022-03-03",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2017-6743",
+                "product": "IOS and IOS XE Software",
+                "dateAdded": "2022-03-03",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2017-6740",
+                "product": "IOS and IOS XE Software",
+                "dateAdded": "2022-03-03",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2017-6739",
+                "product": "IOS and IOS XE Software",
+                "dateAdded": "2022-03-03",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2017-6738",
+                "product": "IOS and IOS XE Software",
+                "dateAdded": "2022-03-03",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2017-6737",
+                "product": "IOS and IOS XE Software",
+                "dateAdded": "2022-03-03",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2017-6736",
+                "product": "IOS and IOS XE Software",
+                "dateAdded": "2022-03-03",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2017-6663",
+                "product": "IOS and IOS XE Software",
+                "dateAdded": "2022-03-03",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2017-6627",
+                "product": "IOS and IOS XE Software",
+                "dateAdded": "2022-03-03",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2017-12319",
+                "product": "IOS XE Software",
+                "dateAdded": "2022-03-03",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2017-12240",
+                "product": "IOS and IOS XE Software",
+                "dateAdded": "2022-03-03",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2017-12238",
+                "product": "Catalyst 6800 Series Switches",
+                "dateAdded": "2022-03-03",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2017-12237",
+                "product": "IOS and IOS XE Software",
+                "dateAdded": "2022-03-03",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2017-12235",
+                "product": "IOS software",
+                "dateAdded": "2022-03-03",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2017-12234",
+                "product": "IOS software",
+                "dateAdded": "2022-03-03",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2017-12233",
+                "product": "IOS software",
+                "dateAdded": "2022-03-03",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2017-12232",
+                "product": "IOS software",
+                "dateAdded": "2022-03-03",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2017-12231",
+                "product": "IOS software",
+                "dateAdded": "2022-03-03",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2020-3452",
+                "product": "Adaptive Security Appliance (ASA) and Firepower Threat Defense (FTD)",
+                "dateAdded": "2021-11-03",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2020-3580",
+                "product": "Adaptive Security Appliance (ASA) and Firepower Threat Defense (FTD)",
+                "dateAdded": "2021-11-03",
+                "Ransomware": "Known"
+            },
+            {
+                "cveID": "CVE-2021-1497",
+                "product": "HyperFlex HX",
+                "dateAdded": "2021-11-03",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2021-1498",
+                "product": "HyperFlex HX",
+                "dateAdded": "2021-11-03",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2018-0171",
+                "product": "IOS and IOS XE",
+                "dateAdded": "2021-11-03",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2020-3118",
+                "product": "IOS XR",
+                "dateAdded": "2021-11-03",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2020-3566",
+                "product": "IOS XR",
+                "dateAdded": "2021-11-03",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2020-3569",
+                "product": "IOS XR",
+                "dateAdded": "2021-11-03",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2020-3161",
+                "product": "Cisco IP Phones",
+                "dateAdded": "2021-11-03",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2019-1653",
+                "product": "Small Business RV320 and RV325 Routers",
+                "dateAdded": "2021-11-03",
+                "Ransomware": "Unknown"
+            },
+            {
+                "cveID": "CVE-2018-0296",
+                "product": "Adaptive Security Appliance (ASA)",
+                "dateAdded": "2021-11-03",
+                "Ransomware": "Unknown"
+            }
+        ],
+        "FakeCompany": []
+    }
+}
